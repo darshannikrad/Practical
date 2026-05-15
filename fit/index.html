@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitZone Gym</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FitZone</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Plans</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Body</h1>
+            <p>Push your limits. Achieve your goals. Become unstoppable.</p>
+            <button class="cta-btn">Join Now</button>
+        </div>
+    </section>
+
+    <section class="plans">
+        <h2>Membership Plans</h2>
+
+        <div class="plan-cards">
+
+            <div class="card">
+                <h3>Monthly</h3>
+                <p class="price">₹999</p>
+                <button>Choose Plan</button>
+            </div>
+
+            <div class="card popular">
+                <h3>3 Months</h3>
+                <p class="price">₹2499</p>
+                <button>Choose Plan</button>
+            </div>
+
+            <div class="card">
+                <h3>Yearly</h3>
+                <p class="price">₹8999</p>
+                <button>Choose Plan</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Near Elpro City Square Mall, Chinchwad</p>
+        <p>📞 9876543210</p>
+        <p>🕒 Open 5 AM – 11 PM</p>
+    </section>
+
+    <button class="chatbot-btn" onclick="toggleChat()">💬</button>
+
+    <div class="chat-container" id="chatContainer">
+        <div class="chat-header">
+            <span>FitZone Assistant</span>
+            <button onclick="toggleChat()">✖</button>
+        </div>
+
+        <div id="chatbox" class="chatbox">
+            <div class="bot-message">
+                Hello! Welcome to FitZone Gym 💪 How can I help you?
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Ask something...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
